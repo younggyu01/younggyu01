@@ -1,18 +1,21 @@
 ### 국영규
 
-화면과 서버, 기기와 데이터를 연결하고, 그 연결을 믿을 수 있게 만드는 개발자입니다.  
-홍익대학교 세종캠퍼스 소프트웨어융합학과 4학년이며, 2027년 8월 졸업 예정입니다.
+React·TypeScript 웹 화면과 Java·Spring Boot·Python API를 연결해 서비스 기능을 개발해 온 신입입니다.  
+실패 상태, 중복 요청, 데이터 오류를 구현과 테스트로 검증하는 데 관심이 있습니다.  
+홍익대학교 세종캠퍼스 소프트웨어융합학과 4학년 · 2027년 8월 졸업 예정 · 현재 풀타임 근무 가능
 
-**포트폴리오** https://younggyu01.github.io/  
-**메일** monst0104@naver.com
+**포트폴리오:** https://younggyu01.github.io/  
+**메일:** monst0104@naver.com
 
-| 프로젝트 | 내용 | 담당 |
-| --- | --- | --- |
-| [CtrlF](https://github.com/younggyu01/ctrlf-front) | 사내 규정을 AI 챗봇이 찾아 답하고, 교육 자료를 영상으로 만들어 주는 사내 교육 서비스. SK쉴더스 루키즈 4기 최종 팀 프로젝트 대상 | 프론트엔드 |
-| [리크 검사 대시보드](https://younggyu01.github.io/#hanil) | 한일전기 세종공장의 리크 검사 결과를 라인별, 날짜별로 조회하는 Windows 프로그램. 세종공장에 배포 | 데이터 저장과 처리 |
-| [Factory Mate](https://github.com/younggyu01/factory-mate-inspection-server) | 스마트글래스를 쓴 작업자가 점검을 요청하고 결과를 눈앞에서 확인하는 제조 현장 지원 플랫폼 | 서버 개발, 시스템 연동 |
-| [Ex Runner](https://younggyu01.github.io/#ex-runner) | 3D로 스캔한 실제 건물에서 비상구를 찾아 대피하는 화재 대피 훈련 시뮬레이터. 특허 출원 공동발명자 | 진행 흐름과 상호작용, Windows 최적화 |
+| 프로젝트 | 담당 및 검증 결과 |
+| --- | --- |
+| [CtrlF](https://github.com/younggyu01/ctrlf-front) | React·TypeScript 프론트엔드, REST/SSE 연동 및 응답 중단 상태·권한 제어. SK쉴더스 루키즈 최종 팀 프로젝트 대상 |
+| [Factory Mate](https://github.com/younggyu01/factory-mate-inspection-server) | Spring Boot 점검 API, 멱등성 키·DB 제약을 통한 재요청 중복 방지, 실제 RV101 연동. 공개 저장소에는 담당 서버 범위만 포함 |
+| [리크 검사 대시보드](https://younggyu01.github.io/#hanil) | Python·PySide6·SQLite 데이터 저장·처리, 실제 검사 파일 2,909개 대조, 한일전기 세종공장에서 사용 중 |
+| [Ex Runner](https://younggyu01.github.io/#ex-runner) | Unreal Engine 5/C++ 훈련 진행·상호작용, Windows 성능 최적화 목표 60fps 달성, 특허 출원 공동발명자 |
+| [GNU Coreutils](https://github.com/younggyu01/coreutils/tree/course-final) | C/Linux 수업용 fork에서 [install --link](https://github.com/younggyu01/coreutils/blob/course-final/src/install-link.c) 구현. 신규 테스트 5개 통과. 공식 upstream 병합 아님 |
+| [High-Fidelity Verification](https://younggyu01.github.io/#more) | Python·Flask 기반 저장·판정 단계 및 시스템 통합, 학과 학술제 팀 장려상 |
 
 저장소를 공개하지 않은 프로젝트는 포트폴리오에서 실제 화면과 시연 영상으로 볼 수 있습니다.
 
-React · TypeScript · Java · Spring Boot · FastAPI · MariaDB · SQLite · Android(Java) · Unreal Engine 5(C++) · Python · Git · Docker
+**기술:** React · TypeScript · Java · Spring Boot · Python · FastAPI · MariaDB · SQLite · C · Linux · Git · Docker
